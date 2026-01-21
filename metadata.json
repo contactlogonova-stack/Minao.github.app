@@ -1,0 +1,5 @@
+{
+  "name": "MinanO ",
+  "description": "High-performance AI thumbnail generator optimized for CTR. Features smart resizing, sector-specific templates, and high-contrast text styling powered by Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
